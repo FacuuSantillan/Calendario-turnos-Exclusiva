@@ -1,0 +1,10 @@
+.title{
+    display: grid;
+    justify-content: center;
+    text-justify: center;
+    font-size: 25px;
+}
+.card{
+    position: absolute;
+    left: 5%;
+}
